@@ -1,0 +1,17 @@
+SMILING'S MY FAVORITE - 9 x 12 in oval basswood plaque
+
+ALREADY DONE IN THIS FILE
+- Stock 9 x 12 in, 0.75 thick, zero = CENTER (XY), TOP (Z)
+- Grey stock outline, blue 3D toolpath boundary, black banner lettering
+- Toolpath: Banner text V-carve, #301 90-deg V-bit, start depth 0
+
+YOU DO (about 2 minutes)
+1. Job Setup: measure your plaque's thickness and pick your machine.
+2. Click the grey stock-outline oval -> Model tab -> Image component ->
+   smiling-sign_heightmap_A_black-is-high.png
+   Height 0.30, Base 0, Invert OFF, Mode Add.
+   Face must stick OUT like a coin. If it's pushed in: delete it, use file B.
+3. Click the blue boundary oval, then add:
+   3D Roughing  - 1/4" flat (#201), stepover 40%, stepdown 0.08", stock to leave 0.015"
+   3D Finishing - 1/16" ball nose, stepover 0.006"  (or 1/8" ball, 0.010", softer detail)
+4. Simulate: outer ring untouched, banner flat except letters, deepest about 0.25".
